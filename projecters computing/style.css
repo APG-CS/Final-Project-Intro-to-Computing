@@ -1,0 +1,298 @@
+  
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: "Segoe UI", Arial, sans-serif;
+  background-color: #ffffff;
+  color: #1e1e1e;
+  line-height: 1.6;
+}
+
+hr {
+  border: 0;
+  border-top: 1px solid #dddddd;
+  margin: 25px 0;
+}
+
+
+.navbar {
+  background-color: #282a35;
+  color: #ffffff;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 12px 24px;
+  position: sticky;
+  top: 0;
+  z-index: 100;
+}
+
+.logo {
+  font-size: 22px;
+  font-weight: bold;
+  color: #ffffff;
+  text-decoration: none;
+}
+
+.logo span {
+  color: #04aa6d;
+}
+
+.nav-links {
+  display: flex;
+  gap: 20px;
+}
+
+.nav-links a {
+  color: #ffffff;
+  text-decoration: none;
+  font-size: 15px;
+  padding: 6px 10px;
+  border-radius: 4px;
+  transition: background-color 0.2s;
+}
+
+.nav-links a:hover {
+  background-color: #04aa6d;
+}
+
+.theme-btn {
+  background-color: #383b4a;
+  color: #ffffff;
+  border: 1px solid #55586b;
+  padding: 6px 12px;
+  border-radius: 4px;
+  cursor: pointer;
+}
+
+.theme-btn:hover {
+  background-color: #4a4e61;
+}
+
+
+.page-wrapper {
+  display: flex;
+  min-height: calc(100vh - 54px);
+}
+
+.sidebar {
+  width: 230px;
+  background-color: #e7e9eb;
+  padding: 20px 0;
+  border-right: 1px solid #cccccc;
+  flex-shrink: 0;
+}
+
+.sidebar h3 {
+  padding: 0 20px 10px 20px;
+  font-size: 18px;
+}
+
+.lesson-btn {
+  display: block;
+  width: 100%;
+  text-align: left;
+  background: none;
+  border: none;
+  padding: 10px 20px;
+  font-size: 15px;
+  cursor: pointer;
+  color: #1e1e1e;
+}
+
+.lesson-btn:hover {
+  background-color: #cccccc;
+}
+
+.lesson-btn.active {
+  background-color: #04aa6d;
+  color: #ffffff;
+  font-weight: bold;
+}
+
+.main-content {
+  flex: 1;
+  padding: 30px;
+  max-width: 950px;
+}
+
+/* =========================================
+   4. CARDS, CODE BOXES & BUTTONS
+   ========================================= */
+.card h1,
+.card h2 {
+  margin-bottom: 10px;
+}
+
+.card p {
+  margin-bottom: 15px;
+}
+
+.example-box {
+  background-color: #e7e9eb;
+  padding: 18px;
+  border-radius: 6px;
+  margin-top: 15px;
+}
+
+.example-box pre {
+  background-color: #ffffff;
+  border-left: 4px solid #04aa6d;
+  padding: 12px;
+  margin: 12px 0;
+  font-family: Consolas, monospace;
+  font-size: 14px;
+  overflow-x: auto;
+}
+
+.btn-green {
+  background-color: #04aa6d;
+  color: #ffffff;
+  border: none;
+  padding: 10px 18px;
+  font-size: 15px;
+  font-weight: bold;
+  border-radius: 5px;
+  cursor: pointer;
+  transition: background-color 0.2s, transform 0.15s;
+}
+
+.btn-green:hover {
+  background-color: #059862;
+  transform: translateY(-2px);
+}
+
+.btn-green.rsvp-done {
+  background-color: #282a35;
+}
+
+/* =========================================
+   5. EDITOR, TABLE & FORM
+   ========================================= */
+.editor-grid {
+  display: flex;
+  gap: 15px;
+  margin-bottom: 15px;
+}
+
+.editor-pane {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+}
+
+.editor-pane label {
+  font-weight: bold;
+  margin-bottom: 6px;
+}
+
+.editor-pane textarea,
+.editor-pane iframe {
+  width: 100%;
+  height: 180px;
+  border: 1px solid #bbbbbb;
+  border-radius: 4px;
+  padding: 10px;
+  font-family: Consolas, monospace;
+  font-size: 14px;
+  background-color: #ffffff;
+}
+
+.events-table {
+  width: 100%;
+  border-collapse: collapse;
+  margin-top: 10px;
+}
+
+.events-table th,
+.events-table td {
+  border: 1px solid #dddddd;
+  padding: 12px;
+  text-align: left;
+}
+
+.events-table th {
+  background-color: #e7e9eb;
+}
+
+.join-form {
+  display: flex;
+  flex-direction: column;
+  max-width: 450px;
+  gap: 10px;
+}
+
+.join-form input,
+.join-form select {
+  padding: 10px;
+  border: 1px solid #bbbbbb;
+  border-radius: 4px;
+  font-size: 15px;
+}
+
+.status-msg {
+  margin-top: 12px;
+  font-weight: bold;
+  color: #04aa6d;
+}
+
+.footer {
+  margin-top: 40px;
+  padding-top: 20px;
+  border-top: 1px solid #dddddd;
+  font-size: 14px;
+  color: #555555;
+}
+
+/* =========================================
+   6. DARK MODE & MOBILE RESPONSIVENESS
+   ========================================= */
+body.dark-mode {
+  background-color: #1d2a35;
+  color: #f1f1f1;
+}
+
+body.dark-mode .sidebar,
+body.dark-mode .example-box,
+body.dark-mode .events-table th {
+  background-color: #282a35;
+  color: #f1f1f1;
+  border-color: #444857;
+}
+
+body.dark-mode .lesson-btn {
+  color: #f1f1f1;
+}
+
+body.dark-mode .lesson-btn:hover {
+  background-color: #383b4a;
+}
+
+body.dark-mode .example-box pre,
+body.dark-mode .editor-pane textarea,
+body.dark-mode .join-form input,
+body.dark-mode .join-form select {
+  background-color: #15202b;
+  color: #f1f1f1;
+  border-color: #444857;
+}
+
+@media (max-width: 768px) {
+  .page-wrapper {
+    flex-direction: column;
+  }
+
+  .sidebar {
+    width: 100%;
+    border-right: none;
+    border-bottom: 1px solid #cccccc;
+  }
+
+  .editor-grid {
+    flex-direction: column;
+  }
+}

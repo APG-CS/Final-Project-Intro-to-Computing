@@ -1,0 +1,158 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>CodeClub Community | Web Development Organization</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- 1. TOP NAVIGATION BAR -->
+  <header class="navbar">
+    <a href="#" class="logo">Code<span>Club</span></a>
+    <nav class="nav-links">
+      <a href="#tutorial-section">Tutorials</a>
+      <a href="#editor-section">Try Editor</a>
+      <a href="#events-section">Events</a>
+      <a href="#join-section">Join Club</a>
+    </nav>
+    <button id="themeBtn" class="theme-btn">Dark Mode</button>
+  </header>
+
+  <!-- 2. MAIN PAGE LAYOUT -->
+  <div class="page-wrapper">
+
+    <!-- LEFT SIDEBAR -->
+    <aside class="sidebar">
+      <h3>Club Handbook</h3>
+      <button class="lesson-btn active" data-lesson="0">1. Club Overview</button>
+      <button class="lesson-btn" data-lesson="1">2. HTML Basics</button>
+      <button class="lesson-btn" data-lesson="2">3. CSS Layout</button>
+      <button class="lesson-btn" data-lesson="3">4. JavaScript DOM</button>
+    </aside>
+
+    <!-- MAIN CONTENT AREA -->
+    <main class="main-content">
+
+      <!-- SECTION A: DYNAMIC TUTORIAL CONTENT -->
+      <section id="tutorial-section" class="card">
+        <h1 id="lessonTitle">Welcome to CodeClub Community</h1>
+        <p id="lessonText">
+          CodeClub is a student-run web development organization dedicated to peer mentorship, weekly coding workshops, and building clean websites using HTML, CSS, and JavaScript.
+        </p>
+
+        <div class="example-box">
+          <h3>Code Example</h3>
+          <pre id="lessonCode">&lt;!DOCTYPE html&gt;
+&lt;html&gt;
+&lt;body&gt;
+  &lt;h1&gt;Hello, CodeClub!&lt;/h1&gt;
+  &lt;p&gt;Welcome to our student developer community.&lt;/p&gt;
+&lt;/body&gt;
+&lt;/html&gt;</pre>
+          <button id="loadToEditorBtn" class="btn-green">Load into Editor »</button>
+        </div>
+      </section>
+
+      <hr>
+
+      <!-- SECTION B: TRY IT YOURSELF EDITOR -->
+      <section id="editor-section" class="card">
+        <h2>Try it Yourself</h2>
+        <p>Edit the HTML code below and click Run Code to see the result.</p>
+
+        <div class="editor-grid">
+          <div class="editor-pane">
+            <label for="codeInput">HTML Input:</label>
+            <textarea id="codeInput" rows="8">&lt;h2&gt;My First Club Page&lt;/h2&gt;
+&lt;p&gt;I am learning web structure!&lt;/p&gt;
+&lt;button&gt;Click Me&lt;/button&gt;</textarea>
+          </div>
+
+          <div class="editor-pane">
+            <label>Live Output:</label>
+            <iframe id="codeOutput" title="Live Code Output"></iframe>
+          </div>
+        </div>
+
+        <button id="runCodeBtn" class="btn-green">Run Code »</button>
+      </section>
+
+      <hr>
+
+      <!-- SECTION C: COMMUNITY EVENTS -->
+      <section id="events-section" class="card">
+        <h2>Upcoming Organization Events</h2>
+        <p>Reserve a seat for our upcoming peer-led campus sessions.</p>
+
+        <table class="events-table">
+          <thead>
+            <tr>
+              <th>Date</th>
+              <th>Workshop Topic</th>
+              <th>Location</th>
+              <th>Action</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td>Oct 18</td>
+              <td>HTML5 Semantic Structure</td>
+              <td>Computer Lab 2</td>
+              <td><button class="btn-green rsvp-btn">RSVP</button></td>
+            </tr>
+            <tr>
+              <td>Oct 25</td>
+              <td>CSS Flexbox &amp; Box Model</td>
+              <td>Room 304</td>
+              <td><button class="btn-green rsvp-btn">RSVP</button></td>
+            </tr>
+            <tr>
+              <td>Nov 02</td>
+              <td>JavaScript Events &amp; Forms</td>
+              <td>Main Auditorium</td>
+              <td><button class="btn-green rsvp-btn">RSVP</button></td>
+            </tr>
+          </tbody>
+        </table>
+      </section>
+
+      <hr>
+
+      <!-- SECTION D: MEMBERSHIP REGISTRATION -->
+      <section id="join-section" class="card">
+        <h2>Join Our Organization</h2>
+        <p>Fill out the form below to become an official student member.</p>
+
+        <form id="joinForm" class="join-form">
+          <label for="memberName">Full Name:</label>
+          <input type="text" id="memberName" placeholder="e.g. Juan Dela Cruz" required>
+
+          <label for="memberEmail">School Email:</label>
+          <input type="email" id="memberEmail" placeholder="e.g. juan@school.edu.ph" required>
+
+          <label for="memberTrack">Preferred Track:</label>
+          <select id="memberTrack">
+            <option value="HTML & CSS">HTML &amp; CSS Fundamentals</option>
+            <option value="JavaScript">JavaScript Interactivity</option>
+            <option value="UI Design">Web Design &amp; Layout</option>
+          </select>
+
+          <button type="submit" class="btn-green">Register Now</button>
+        </form>
+
+        <p id="formMessage" class="status-msg"></p>
+      </section>
+
+      <!-- 3. FOOTER -->
+      <footer class="footer">
+        <p>&copy; 2026 CodeClub Student Organization. Built with HTML, CSS, and JavaScript.</p>
+      </footer>
+
+    </main>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
