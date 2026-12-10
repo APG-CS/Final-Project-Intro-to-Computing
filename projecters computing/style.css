@@ -23,7 +23,7 @@ hr {
   display: flex;
   align-items: center;
   justify-content: space-between;
-  padding: 12px 24px;
+  padding: 12px 25px;
   position: sticky;
   top: 0;
   z-index: 100;
